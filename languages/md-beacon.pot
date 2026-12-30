@@ -1,0 +1,1260 @@
+# Copyright (C) 2026 Smart Leading Solutions LLC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-28T09:18:07+00:00\n"
+"Project-Id-Version: MD Beacon – Automatic Markdown & LLMs.txt 1.2.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/md-beacon\n"
+"X-Domain: md-beacon\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: md-beacon.php:3
+#: admin/class-md-beacon-admin.php:71
+msgid "MD Beacon – Automatic Markdown & LLMs.txt"
+msgstr ""
+
+#. Description of the plugin
+#: md-beacon.php:4
+msgid "Creates clean Markdown and llms.txt files for AI tools. Visitors still see your normal pages."
+msgstr ""
+
+#. Author of the plugin
+#: md-beacon.php:8
+msgid "Smart Leading Solutions LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: md-beacon.php:9
+msgid "https://smartleading.net/"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:72
+#: admin/views/header.php:30
+#: admin/views/header.php:35
+#: admin/views/header.php:36
+#: includes/class-md-beacon-diagnostics.php:56
+msgid "MD Beacon"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:79
+#: admin/views/dashboard.php:14
+#: admin/views/header.php:20
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:80
+#: admin/views/files.php:16
+#: admin/views/header.php:21
+msgid "Markdown Files"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:81
+#: admin/views/failed.php:14
+#: admin/views/header.php:22
+msgid "Failed Files"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:82
+#: admin/views/header.php:23
+#: admin/views/settings.php:24
+msgid "Settings"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:83
+msgid "Activity Logs"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:84
+msgid "Diagnostics"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:85
+#: admin/views/preview.php:16
+msgid "Edit Markdown"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:107
+msgid "This will regenerate Markdown for many pages and replace custom edits. Continue?"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:108
+msgid "Working…"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:109
+msgid "Done."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:110
+msgid "Request failed"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:111
+msgid "Select at least one row."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:112
+msgid "Copied to clipboard."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:113
+#: admin/views/dashboard.php:45
+msgid "No file is being processed."
+msgstr ""
+
+#. translators: %s: completion percentage.
+#: admin/class-md-beacon-admin.php:115
+#: admin/views/dashboard.php:40
+#, php-format
+msgid "%s%% complete"
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:239
+#: admin/class-md-beacon-admin.php:303
+msgid "Markdown record not found."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:284
+msgid "MD Beacon settings were updated."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:308
+#: admin/class-md-beacon-admin.php:364
+msgid "Markdown is not available for this content."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:312
+msgid "You cannot edit this file."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:340
+msgid "Custom Markdown was saved."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:359
+msgid "Markdown file not found."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:368
+msgid "You cannot download this file."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:411
+#: includes/class-md-beacon-rest.php:297
+msgid "Content was excluded from Markdown generation."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:428
+msgid "The stored Markdown file was deleted."
+msgstr ""
+
+#: admin/class-md-beacon-admin.php:459
+msgid "You do not have permission to manage MD Beacon."
+msgstr ""
+
+#: admin/views/dashboard.php:15
+msgid "Visitors keep the normal HTML pages. AI tools get a clean Markdown copy on separate addresses."
+msgstr ""
+
+#: admin/views/dashboard.php:20
+#: includes/class-md-beacon-extractor.php:116
+#: includes/class-md-beacon-llms.php:217
+#: includes/class-md-beacon-llms.php:249
+msgid "Homepage"
+msgstr ""
+
+#: admin/views/dashboard.php:21
+msgid "Any public page"
+msgstr ""
+
+#: admin/views/dashboard.php:22
+msgid "Discovery index"
+msgstr ""
+
+#: admin/views/dashboard.php:25
+msgid "Eligible content"
+msgstr ""
+
+#: admin/views/dashboard.php:26
+msgid "Generated files"
+msgstr ""
+
+#: admin/views/dashboard.php:27
+msgid "Remaining"
+msgstr ""
+
+#: admin/views/dashboard.php:28
+msgid "Queued"
+msgstr ""
+
+#: admin/views/dashboard.php:29
+msgid "Processing"
+msgstr ""
+
+#: admin/views/dashboard.php:30
+msgid "Failed"
+msgstr ""
+
+#: admin/views/dashboard.php:31
+msgid "Outdated"
+msgstr ""
+
+#: admin/views/dashboard.php:32
+msgid "Excluded"
+msgstr ""
+
+#: admin/views/dashboard.php:33
+msgid "Scheduled retries"
+msgstr ""
+
+#: admin/views/dashboard.php:39
+#: admin/views/dashboard.php:42
+msgid "Generation progress"
+msgstr ""
+
+#: admin/views/dashboard.php:46
+msgid "Pending"
+msgstr ""
+
+#: admin/views/dashboard.php:46
+#: admin/views/files.php:73
+msgid "Updated"
+msgstr ""
+
+#: admin/views/dashboard.php:46
+msgid "Skipped"
+msgstr ""
+
+#: admin/views/dashboard.php:50
+#: admin/views/diagnostics.php:60
+msgid "Last sync"
+msgstr ""
+
+#: admin/views/dashboard.php:50
+msgid "Not yet"
+msgstr ""
+
+#: admin/views/dashboard.php:54
+msgid "Next run"
+msgstr ""
+
+#: admin/views/dashboard.php:54
+msgid "Not scheduled"
+msgstr ""
+
+#: admin/views/dashboard.php:58
+msgid "Markdown size"
+msgstr ""
+
+#: admin/views/dashboard.php:65
+msgid "Quick actions"
+msgstr ""
+
+#: admin/views/dashboard.php:68
+msgid "Generate missing files"
+msgstr ""
+
+#: admin/views/dashboard.php:69
+msgid "Retry failed files"
+msgstr ""
+
+#: admin/views/dashboard.php:70
+msgid "Refresh outdated files"
+msgstr ""
+
+#: admin/views/dashboard.php:71
+msgid "Pause background work"
+msgstr ""
+
+#: admin/views/dashboard.php:72
+msgid "Resume background work"
+msgstr ""
+
+#: admin/views/dashboard.php:73
+msgid "Rebuild llms.txt"
+msgstr ""
+
+#: admin/views/dashboard.php:74
+msgid "Rebuild all files"
+msgstr ""
+
+#: admin/views/dashboard.php:77
+msgid "Rebuild all replaces your custom edits. Use the editor to keep your own wording."
+msgstr ""
+
+#: admin/views/dashboard.php:96
+msgid "Public Markdown addresses"
+msgstr ""
+
+#: admin/views/dashboard.php:106
+msgid "Copy"
+msgstr ""
+
+#: admin/views/dashboard.php:110
+msgid "People always see HTML. Markdown is served only on these addresses."
+msgstr ""
+
+#: admin/views/dashboard.php:115
+msgid "Content by type"
+msgstr ""
+
+#: admin/views/dashboard.php:116
+msgid "View all files"
+msgstr ""
+
+#: admin/views/dashboard.php:119
+msgid "No content records yet. Click Generate missing files to start."
+msgstr ""
+
+#: admin/views/diagnostics.php:14
+#: admin/views/header.php:25
+msgid "Health"
+msgstr ""
+
+#: admin/views/diagnostics.php:15
+msgid "Check storage, address rules, the queue, and public Markdown links in one place."
+msgstr ""
+
+#: admin/views/diagnostics.php:24
+msgid "Everything looks good"
+msgstr ""
+
+#: admin/views/diagnostics.php:24
+msgid "Some checks need attention"
+msgstr ""
+
+#. translators: 1: passed checks, 2: total checks.
+#: admin/views/diagnostics.php:25
+#, php-format
+msgid "%1$d of %2$d checks passed."
+msgstr ""
+
+#: admin/views/diagnostics.php:31
+msgid "System checks"
+msgstr ""
+
+#: admin/views/diagnostics.php:45
+msgid "OK"
+msgstr ""
+
+#: admin/views/diagnostics.php:45
+msgid "Needs attention"
+msgstr ""
+
+#: admin/views/diagnostics.php:54
+msgid "Queue"
+msgstr ""
+
+#: admin/views/diagnostics.php:57
+msgid "Pending jobs"
+msgstr ""
+
+#: admin/views/diagnostics.php:58
+msgid "Stuck jobs"
+msgstr ""
+
+#: admin/views/diagnostics.php:59
+msgid "Last background run"
+msgstr ""
+
+#: admin/views/diagnostics.php:59
+#: admin/views/diagnostics.php:60
+msgid "Never"
+msgstr ""
+
+#: admin/views/diagnostics.php:65
+msgid "Endpoints"
+msgstr ""
+
+#: admin/views/diagnostics.php:73
+msgid "Open"
+msgstr ""
+
+#: admin/views/diagnostics.php:78
+msgid "No DNS records or crawler approval are needed."
+msgstr ""
+
+#: admin/views/failed.php:15
+msgid "Review why a Markdown file could not be generated, then retry one item or the whole failed queue."
+msgstr ""
+
+#: admin/views/failed.php:20
+msgid "Retry All Failed"
+msgstr ""
+
+#: admin/views/failed.php:21
+msgid "Retry Selected"
+msgstr ""
+
+#: admin/views/failed.php:22
+msgid "Reset failed jobs"
+msgstr ""
+
+#: admin/views/failed.php:29
+#: admin/views/files.php:67
+msgid "Title"
+msgstr ""
+
+#: admin/views/failed.php:30
+#: admin/views/files.php:68
+msgid "Type"
+msgstr ""
+
+#: admin/views/failed.php:31
+msgid "Failure time"
+msgstr ""
+
+#: admin/views/failed.php:32
+msgid "Attempts"
+msgstr ""
+
+#: admin/views/failed.php:33
+msgid "Reason"
+msgstr ""
+
+#: admin/views/failed.php:34
+msgid "Next retry"
+msgstr ""
+
+#: admin/views/failed.php:35
+#: admin/views/files.php:70
+msgid "Status"
+msgstr ""
+
+#: admin/views/failed.php:36
+#: admin/views/files.php:74
+msgid "Actions"
+msgstr ""
+
+#: admin/views/failed.php:41
+msgid "No failed Markdown files."
+msgstr ""
+
+#: admin/views/failed.php:51
+msgid "Manual retry required"
+msgstr ""
+
+#: admin/views/failed.php:54
+#: admin/views/files.php:102
+msgid "Retry"
+msgstr ""
+
+#: admin/views/files.php:17
+msgid "Search, edit, regenerate, or exclude the Markdown copy of each public page. Human visitors keep seeing the original HTML URL."
+msgstr ""
+
+#: admin/views/files.php:23
+msgid "Search title or URL"
+msgstr ""
+
+#: admin/views/files.php:25
+msgid "All statuses"
+msgstr ""
+
+#: admin/views/files.php:31
+msgid "All types"
+msgstr ""
+
+#: admin/views/files.php:37
+msgid "Modified from"
+msgstr ""
+
+#: admin/views/files.php:41
+msgid "Modified to"
+msgstr ""
+
+#: admin/views/files.php:45
+msgid "Generated from"
+msgstr ""
+
+#: admin/views/files.php:49
+msgid "Generated to"
+msgstr ""
+
+#: admin/views/files.php:52
+#: admin/views/logs.php:57
+msgid "Filter"
+msgstr ""
+
+#: admin/views/files.php:56
+msgid "Retry selected"
+msgstr ""
+
+#: admin/views/files.php:57
+msgid "Regenerate selected"
+msgstr ""
+
+#: admin/views/files.php:58
+msgid "Exclude selected"
+msgstr ""
+
+#: admin/views/files.php:59
+msgid "Include selected"
+msgstr ""
+
+#: admin/views/files.php:69
+msgid "Markdown URL"
+msgstr ""
+
+#: admin/views/files.php:71
+msgid "Size"
+msgstr ""
+
+#: admin/views/files.php:72
+msgid "Words"
+msgstr ""
+
+#: admin/views/files.php:79
+msgid "No Markdown records match these filters."
+msgstr ""
+
+#: admin/views/files.php:87
+msgid "Custom edit"
+msgstr ""
+
+#: admin/views/files.php:97
+msgid "Edit"
+msgstr ""
+
+#: admin/views/files.php:98
+#: admin/views/preview.php:62
+msgid "Download"
+msgstr ""
+
+#: admin/views/files.php:99
+msgid "Copy URL"
+msgstr ""
+
+#: admin/views/files.php:100
+msgid "Original"
+msgstr ""
+
+#: admin/views/files.php:101
+msgid "Regenerate"
+msgstr ""
+
+#: admin/views/files.php:104
+msgid "Delete"
+msgstr ""
+
+#: admin/views/files.php:107
+msgid "Include"
+msgstr ""
+
+#: admin/views/files.php:109
+msgid "Exclude"
+msgstr ""
+
+#: admin/views/header.php:24
+#: admin/views/logs.php:17
+msgid "Activity"
+msgstr ""
+
+#: admin/views/header.php:43
+#: admin/views/header.php:44
+msgid "Generation active"
+msgstr ""
+
+#: admin/views/header.php:43
+#: admin/views/header.php:44
+msgid "Processing paused"
+msgstr ""
+
+#: admin/views/header.php:46
+msgid "Open llms.txt"
+msgstr ""
+
+#: admin/views/header.php:49
+msgid "MD Beacon screens"
+msgstr ""
+
+#: admin/views/logs.php:18
+msgid "See generation, retries, custom Markdown saves, exclusions, and settings changes as they happen."
+msgstr ""
+
+#: admin/views/logs.php:25
+msgid "All events"
+msgstr ""
+
+#: admin/views/logs.php:52
+msgid "All levels"
+msgstr ""
+
+#: admin/views/logs.php:62
+msgid "Time"
+msgstr ""
+
+#: admin/views/logs.php:63
+msgid "Event"
+msgstr ""
+
+#: admin/views/logs.php:64
+msgid "Level"
+msgstr ""
+
+#: admin/views/logs.php:65
+msgid "Item"
+msgstr ""
+
+#: admin/views/logs.php:66
+msgid "Message"
+msgstr ""
+
+#: admin/views/logs.php:71
+msgid "No activity has been recorded yet."
+msgstr ""
+
+#: admin/views/preview.php:17
+msgid "Change the Markdown that AI readers receive. The public HTML page stays exactly as visitors already see it."
+msgstr ""
+
+#: admin/views/preview.php:22
+msgid "Title:"
+msgstr ""
+
+#: admin/views/preview.php:23
+msgid "Original URL:"
+msgstr ""
+
+#: admin/views/preview.php:24
+msgid "Markdown URL:"
+msgstr ""
+
+#: admin/views/preview.php:25
+msgid "Words:"
+msgstr ""
+
+#: admin/views/preview.php:26
+msgid "Size:"
+msgstr ""
+
+#: admin/views/preview.php:28
+msgid "Custom edit is protected from automatic regeneration"
+msgstr ""
+
+#: admin/views/preview.php:33
+msgid "Markdown saved. Automatic updates will keep this custom version until you regenerate the file."
+msgstr ""
+
+#: admin/views/preview.php:43
+msgid "This content is not publicly eligible, so its Markdown cannot be edited or published."
+msgstr ""
+
+#: admin/views/preview.php:51
+msgid "Markdown editor"
+msgstr ""
+
+#: admin/views/preview.php:55
+msgid "Formatted preview"
+msgstr ""
+
+#: admin/views/preview.php:60
+msgid "Save Markdown"
+msgstr ""
+
+#: admin/views/preview.php:61
+msgid "Copy Markdown"
+msgstr ""
+
+#: admin/views/preview.php:63
+msgid "Restore generated Markdown"
+msgstr ""
+
+#: admin/views/preview.php:64
+msgid "Back to files"
+msgstr ""
+
+#: admin/views/settings.php:25
+msgid "Only the options you need. Everything else runs with safe defaults."
+msgstr ""
+
+#: admin/views/settings.php:30
+msgid "Settings saved."
+msgstr ""
+
+#: admin/views/settings.php:38
+msgid "Generation"
+msgstr ""
+
+#: admin/views/settings.php:39
+msgid "Turn Markdown files on and keep them up to date."
+msgstr ""
+
+#: admin/views/settings.php:40
+msgid "Create Markdown files"
+msgstr ""
+
+#: admin/views/settings.php:41
+msgid "Update files when a page changes"
+msgstr ""
+
+#: admin/views/settings.php:44
+msgid "Content types"
+msgstr ""
+
+#: admin/views/settings.php:45
+msgid "Choose which content gets a Markdown file."
+msgstr ""
+
+#: admin/views/settings.php:57
+msgid "AI discovery files"
+msgstr ""
+
+#: admin/views/settings.php:58
+msgid "llms.txt lists every generated Markdown file for pages and posts."
+msgstr ""
+
+#: admin/views/settings.php:59
+msgid "Serve /llms.txt"
+msgstr ""
+
+#: admin/views/settings.php:60
+msgid "Add a Markdown link to each page"
+msgstr ""
+
+#: admin/views/settings.php:63
+msgid "Existing llms.txt file"
+msgstr ""
+
+#: admin/views/settings.php:64
+msgid "MD Beacon serves llms.txt by default. If the site already has an llms.txt file, that file is moved aside and the plugin serves its own llms.txt. Choose keep to restore the previous file."
+msgstr ""
+
+#: admin/views/settings.php:66
+msgid "Let MD Beacon serve llms.txt"
+msgstr ""
+
+#: admin/views/settings.php:67
+msgid "Detect an existing file and do not overwrite it"
+msgstr ""
+
+#: admin/views/settings.php:68
+msgid "Always keep the existing file"
+msgstr ""
+
+#: admin/views/settings.php:72
+msgid "Exclusions"
+msgstr ""
+
+#: admin/views/settings.php:73
+msgid "Skip pages or remove parts of a page."
+msgstr ""
+
+#: admin/views/settings.php:74
+msgid "Skip unmodified Sample Page and Hello world content"
+msgstr ""
+
+#: admin/views/settings.php:75
+msgid "Page IDs to skip, separated by commas"
+msgstr ""
+
+#: admin/views/settings.php:77
+msgid "Page IDs to keep even if they are default demo content"
+msgstr ""
+
+#: admin/views/settings.php:79
+msgid "CSS selectors to remove"
+msgstr ""
+
+#: admin/views/settings.php:83
+msgid "Uninstall"
+msgstr ""
+
+#: admin/views/settings.php:84
+msgid "Choose what happens when you delete the plugin."
+msgstr ""
+
+#: admin/views/settings.php:85
+msgid "Delete all plugin data and files"
+msgstr ""
+
+#: admin/views/settings.php:88
+msgid "Save settings"
+msgstr ""
+
+#: includes/adapters/class-md-beacon-adapters.php:204
+msgid "SKU"
+msgstr ""
+
+#: includes/adapters/class-md-beacon-adapters.php:208
+msgid "Price"
+msgstr ""
+
+#: includes/adapters/class-md-beacon-adapters.php:210
+msgid "Availability"
+msgstr ""
+
+#: includes/adapters/class-md-beacon-adapters.php:210
+msgid "In stock"
+msgstr ""
+
+#: includes/adapters/class-md-beacon-adapters.php:210
+msgid "Out of stock"
+msgstr ""
+
+#: includes/adapters/class-md-beacon-adapters.php:225
+msgid "Product details"
+msgstr ""
+
+#: includes/adapters/class-md-beacon-adapters.php:246
+msgid "Catalog details"
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:35
+msgid "MD Beacon Markdown generation"
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:53
+msgid "MD Beacon has failed Markdown jobs"
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:53
+msgid "MD Beacon generation looks healthy"
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:59
+msgid "Review MD Beacon diagnostics for queue, storage, and endpoint status."
+msgstr ""
+
+#. translators: %s: PHP version.
+#: includes/class-md-beacon-diagnostics.php:80
+#, php-format
+msgid "PHP version %s"
+msgstr ""
+
+#. translators: %s: PHP version.
+#: includes/class-md-beacon-diagnostics.php:81
+msgid "Use PHP 8.0 or newer."
+msgstr ""
+
+#. translators: %s: WordPress version.
+#: includes/class-md-beacon-diagnostics.php:85
+#, php-format
+msgid "WordPress version %s"
+msgstr ""
+
+#. translators: %s: WordPress version.
+#: includes/class-md-beacon-diagnostics.php:86
+msgid "Use WordPress 6.4 or newer."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:90
+msgid "Required PHP extensions: DOM, libxml, mbstring."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:91
+msgid "Ask the host to enable DOM, libxml, and mbstring."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:95
+msgid "WP-Cron is disabled. Configure a real server cron to call wp-cron.php."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:95
+msgid "WP-Cron is available."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:96
+msgid "If WP-Cron is disabled, schedule a server cron every five minutes: php wp-cron.php or wget the wp-cron.php URL."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:100
+msgid "Markdown storage is writable."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:100
+#: includes/class-md-beacon-storage.php:125
+msgid "Markdown storage is not writable."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:101
+msgid "Make wp-content/uploads writable by PHP."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:105
+msgid "Pretty permalinks are enabled."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:105
+msgid "Pretty permalinks are required for /index.md and llms.txt."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:106
+msgid "Go to Settings > Permalinks and choose any structure other than Plain."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:110
+msgid "A page cache was detected. Same-URL Markdown negotiation may mix HTML and Markdown unless the cache varies on Accept."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:110
+msgid "No common page cache constant was detected."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:111
+msgid "Keep separate /index.md endpoints, or configure the cache to vary on Accept before enabling negotiation."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:115
+msgid "An existing llms.txt file is still in the site root, so the web server may keep serving it."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:115
+msgid "A physical llms.txt file is blocking plugin-generated llms.txt."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:115
+msgid "MD Beacon can serve llms.txt."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:116
+msgid "Leave MD Beacon set to serve llms.txt, or choose keep to restore the previous file."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:120
+msgid "Markdown rewrite rules are registered."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:120
+msgid "Markdown rewrite rules are missing."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:121
+msgid "Save permalinks once, or deactivate and reactivate MD Beacon."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:125
+msgid "The MD Beacon REST routes are registered."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:125
+msgid "The MD Beacon REST routes are missing."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:126
+msgid "Deactivate and reactivate MD Beacon, then reload this screen."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:201
+msgid "The homepage Markdown endpoint responded successfully."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:202
+#: includes/class-md-beacon-diagnostics.php:217
+msgid "Confirm pretty permalinks, rewrite rules, and that homepage Markdown has been generated."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:209
+msgid "Homepage Markdown is generated and rewrite rules are present. A loopback request could not verify the public URL from this screen."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:210
+msgid "Open /index.md in a browser to confirm the public response."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:216
+msgid "The homepage Markdown endpoint did not return Markdown."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:216
+msgid "Homepage Markdown has not been generated yet."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:232
+msgid "No homepage Markdown file is stored yet, so direct file access was not tested."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:233
+msgid "Generate homepage Markdown, then reload diagnostics."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:242
+msgid "Direct file access could not be verified because the loopback request failed."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:243
+msgid "Request the stored file URL yourself and confirm the server denies it."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:250
+msgid "Direct HTTP access to stored Markdown files is blocked."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:250
+msgid "A stored Markdown file is directly readable over HTTP. Public delivery must go through WordPress."
+msgstr ""
+
+#: includes/class-md-beacon-diagnostics.php:251
+msgid "Deny web access to wp-content/uploads/md-beacon/. Apache uses the plugin .htaccess file. Nginx needs an equivalent deny rule."
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:278
+msgid "Markdown was removed because the content is no longer publicly eligible."
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:362
+msgid "Idle"
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:364
+msgid "Paused"
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:366
+msgid "Generating"
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:368
+msgid "Waiting"
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:370
+msgid "Completed with Errors"
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:372
+msgid "Complete"
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:688
+msgid "Off"
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:692
+msgid "Waiting for llms.txt conflict choice"
+msgstr ""
+
+#: includes/class-md-beacon-discovery.php:694
+msgid "Updates automatically"
+msgstr ""
+
+#: includes/class-md-beacon-extractor.php:31
+msgid "This content is not publicly eligible for Markdown."
+msgstr ""
+
+#: includes/class-md-beacon-extractor.php:53
+msgid "No meaningful public content could be extracted."
+msgstr ""
+
+#: includes/class-md-beacon-extractor.php:88
+msgid "The homepage is excluded from Markdown generation."
+msgstr ""
+
+#: includes/class-md-beacon-extractor.php:141
+msgid "Refused to fetch a URL that is not on this site."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-md-beacon-extractor.php:164
+#, php-format
+msgid "Rendered page request failed with status %d."
+msgstr ""
+
+#: includes/class-md-beacon-extractor.php:169
+msgid "Refused a redirect to another host."
+msgstr ""
+
+#: includes/class-md-beacon-generator.php:67
+msgid "The content record no longer exists."
+msgstr ""
+
+#: includes/class-md-beacon-generator.php:140
+msgid "Markdown generated successfully."
+msgstr ""
+
+#: includes/class-md-beacon-generator.php:142
+msgid "A previously failed Markdown file was recovered."
+msgstr ""
+
+#: includes/class-md-beacon-generator.php:183
+#: includes/class-md-beacon-generator.php:186
+#: includes/class-md-beacon-generator.php:196
+#: includes/class-md-beacon-generator.php:199
+msgid "Markdown is not available."
+msgstr ""
+
+#: includes/class-md-beacon-generator.php:191
+msgid "Markdown has not been generated yet."
+msgstr ""
+
+#: includes/class-md-beacon-generator.php:204
+msgid "The Markdown file is missing."
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:70
+msgid "The existing llms.txt file could not be moved because Markdown storage is not writable."
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:76
+msgid "The existing llms.txt file could not be backed up."
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:82
+msgid "The existing llms.txt file is still in place, so the web server will keep serving it."
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:88
+msgid "The previous llms.txt file was moved aside and MD Beacon now serves llms.txt."
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:133
+msgid "A manually maintained llms.txt file already exists. Authorize replacement in MD Beacon settings if you want this plugin to serve llms.txt."
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:216
+#: includes/class-md-beacon-llms.php:244
+#: includes/class-md-beacon-llms.php:245
+#: includes/class-md-beacon-llms.php:255
+#: includes/class-md-beacon-llms.php:286
+#: includes/class-md-beacon-llms.php:309
+msgid "Pages"
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:289
+#: includes/class-md-beacon-llms.php:310
+msgid "Blog Posts"
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:292
+#: includes/class-md-beacon-llms.php:311
+msgid "Products"
+msgstr ""
+
+#: includes/class-md-beacon-llms.php:295
+#: includes/class-md-beacon-llms.php:312
+msgid "Services"
+msgstr ""
+
+#: includes/class-md-beacon-migration.php:80
+msgid "Markdown Relay was still loaded for this request, so MD Beacon served the public Markdown files and will finish migrating after the next page load."
+msgstr ""
+
+#. translators: %d: number of H1 headings.
+#: includes/class-md-beacon-normalizer.php:50
+#, php-format
+msgid "This file has %d top-level headings. Generated files use exactly one."
+msgstr ""
+
+#: includes/class-md-beacon-normalizer.php:55
+msgid "This file still contains an unresolved shortcode."
+msgstr ""
+
+#: includes/class-md-beacon-plugin.php:79
+msgid "MD Beacon stores generated Markdown files, generation status, job queue records, and activity logs on this website. It does not send site content to external AI services."
+msgstr ""
+
+#: includes/class-md-beacon-plugin.php:80
+msgid "Public Markdown endpoints expose only content that is already publicly viewable. Drafts, private posts, password-protected posts, and excluded content are not published as Markdown."
+msgstr ""
+
+#: includes/class-md-beacon-queue.php:192
+msgid "An interrupted generation job was recovered."
+msgstr ""
+
+#: includes/class-md-beacon-rest.php:144
+#: includes/class-md-beacon-rest.php:147
+msgid "Too many MD Beacon actions. Please wait a moment and try again."
+msgstr ""
+
+#: includes/class-md-beacon-rest.php:201
+msgid "llms.txt was rebuilt from the Markdown file registry."
+msgstr ""
+
+#: includes/class-md-beacon-rest.php:210
+msgid "Background processing was paused."
+msgstr ""
+
+#: includes/class-md-beacon-rest.php:227
+msgid "Background processing was resumed."
+msgstr ""
+
+#: includes/class-md-beacon-rest.php:311
+msgid "Content was included in Markdown generation."
+msgstr ""
+
+#: includes/class-md-beacon-rest.php:316
+msgid "Unknown MD Beacon action."
+msgstr ""
+
+#. translators: 1: attempt number, 2: delay seconds.
+#: includes/class-md-beacon-retry.php:54
+#, php-format
+msgid "Retry %1$d scheduled in %2$d seconds."
+msgstr ""
+
+#: includes/class-md-beacon-retry.php:95
+msgid "A manual retry was requested."
+msgstr ""
+
+#. translators: %d: number of records.
+#: includes/class-md-beacon-retry.php:132
+#, php-format
+msgid "%d failed Markdown records were reset."
+msgstr ""
+
+#: includes/class-md-beacon-router.php:124
+#: includes/class-md-beacon-router.php:161
+msgid "Markdown is not available for this URL."
+msgstr ""
+
+#: includes/class-md-beacon-sanitizer.php:31
+msgid "The Markdown submission was not valid text."
+msgstr ""
+
+#: includes/class-md-beacon-sanitizer.php:39
+msgid "The Markdown submission could not be read."
+msgstr ""
+
+#: includes/class-md-beacon-sanitizer.php:43
+msgid "The Markdown file is too large to save."
+msgstr ""
+
+#: includes/class-md-beacon-scheduler.php:39
+msgid "Every minute"
+msgstr ""
+
+#: includes/class-md-beacon-scheduler.php:43
+msgid "Every five minutes"
+msgstr ""
+
+#: includes/class-md-beacon-scheduler.php:47
+msgid "Every fifteen minutes"
+msgstr ""
+
+#: includes/class-md-beacon-storage.php:135
+msgid "Invalid Markdown storage path."
+msgstr ""
+
+#: includes/class-md-beacon-storage.php:141
+msgid "Unable to write the Markdown file."
+msgstr ""
+
+#: includes/class-md-beacon-storage.php:151
+#: includes/class-md-beacon-storage.php:160
+msgid "Unable to replace the Markdown file."
+msgstr ""
+
+#: includes/class-md-beacon-sync.php:88
+msgid "Markdown was invalidated because the content was deleted or trashed."
+msgstr ""
+
+#: includes/class-md-beacon-sync.php:161
+msgid "Markdown was invalidated because the content is no longer public."
+msgstr ""
+
+#: includes/class-md-beacon-sync.php:180
+msgid "Custom Markdown was kept after the source content changed."
+msgstr ""
+
+#. translators: 1: active plugin folder, 2: duplicate plugin folder.
+#: md-beacon.php:35
+#, php-format
+msgid "MD Beacon is installed twice. The copy in \"%1$s\" is running; the copy in \"%2$s\" was not loaded. Deactivate and delete the copy you do not need."
+msgstr ""
